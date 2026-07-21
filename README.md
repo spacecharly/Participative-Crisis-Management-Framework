@@ -38,7 +38,7 @@ In a crisis, lives may be at stake and every decision must be supported by solid
 
 ## 🏗️ What We Build Upon
 
-- **[Adhocracy](https://adhocracy.plus/features/)** — a free and open source set of apps for digital democracy.
+- **[Adhocracy](https://github.com/liqd/adhocracy4)** — a free and open source set of apps for digital democracy.
 - A team of skilled and passionate people around participative democracy, visual arts, IT and journalism.
 - State-of-the-art concepts in digital and participative democracy, fact-checking and political processes.
 
